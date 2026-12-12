@@ -25,8 +25,12 @@ file = "config/modpack_defaults/config/modernfix-mixins.properties"
 hash = "a8e2e2d640e9d7b6992ca25c69a5225e3840663f2b23b91432ad95456b8d0733"
 
 [[files]]
+file = "config/modpack_defaults/config/sodium-options.json"
+hash = "65076783919b2d144e1a991b9448e7a79132fc126c950bedb6c6b1a873056540"
+
+[[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "c827270cfdb6a821bf1519387b4a3b96c2774815c0359291b01a11f587731411"
+hash = "403e26da8e9d270a692f2ff86403661529f12314819979e172f1ee44d9717400"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -46,11 +50,6 @@ metafile = true
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
-metafile = true
-
-[[files]]
-file = "mods/chunky.pw.toml"
-hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
@@ -290,7 +289,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "2818804a0973a136c0ff2b0da744d3864743a704b1ca068479421877463a78bb"
+hash = "0e443b98f37ddce8fb71bc5e01b975b78c6fb9ac16be4fe5699a5be3ea78d5f1"
 
 [[files]]
 file = "unsup.jar"
