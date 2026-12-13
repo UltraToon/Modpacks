@@ -1,0 +1,13 @@
+name = "Slipstream"
+filename = "slipstream-1.21.1-neoforge-0.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XDGYMuZ6/versions/cWsuowVF/slipstream-1.21.1-neoforge-0.2.0.jar"
+hash-format = "sha512"
+hash = "fccf1d715168c8311b16d4110114ce7f957a22f3a6afa77ab743e7b0735619df423b0f47968003485de766c23f78009b569e73066043c3edd00071331006c215"
+
+[update]
+[update.modrinth]
+mod-id = "XDGYMuZ6"
+version = "cWsuowVF"

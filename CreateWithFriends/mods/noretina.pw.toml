@@ -1,0 +1,13 @@
+name = "noRetina"
+filename = "retino-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "237a73a9d2ad458638551cd122cdaea955f055f4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7981860
+project-id = 1524443
