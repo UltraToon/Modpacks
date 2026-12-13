@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "84898df11a0c2c4557c0e919f26597bcccc46c3df3b71ffdcaa8d736a0197707"
+hash = "428c4c7bc18ce6ee8a4281b42e33fe4fe0348b669eb42ed627f840d8427b4576"
 
 [[files]]
 file = "config/c2me.toml"
@@ -69,6 +69,16 @@ metafile = true
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "bc8f73d505924c9e0f05da43e0a232532b845287b26aa27abde2410971b0e278"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -217,11 +227,6 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
-metafile = true
-
-[[files]]
 file = "mods/iris-veil-compat.pw.toml"
 hash = "b476c11bda5022790fab2474dbdae4a21b23c84d652615ab1e7678503f6d3888"
 metafile = true
@@ -254,11 +259,6 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
-metafile = true
-
-[[files]]
-file = "mods/libipn.pw.toml"
-hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
 
 [[files]]
