@@ -232,6 +232,11 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "2cb7be6535523c37e32f1f0961b88d297bf5f53b0b496765f6d4a21bf99928ad"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
@@ -339,11 +344,6 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
-metafile = true
-
-[[files]]
-file = "mods/slipstream.pw.toml"
-hash = "f1d17173ed7e3fad73624e23ec0c04d7825acdf21d3c078244fb813e3e930e1f"
 metafile = true
 
 [[files]]
