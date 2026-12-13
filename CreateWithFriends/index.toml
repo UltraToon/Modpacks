@@ -37,6 +37,11 @@ file = "config/modpack_defaults/options.txt"
 hash = "67baa583e9ecfc16c25f3309b33fe8a4ccfcecf923a7f02915cb1bc92aca4f62"
 
 [[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+metafile = true
+
+[[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
 metafile = true
