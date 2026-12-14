@@ -15,7 +15,7 @@ flavors = ["dev_on"]
 
 [flavor_groups.distanthorizons]
 name = "Distant Horizons"
-description = "TEMPORARY TOGGLE, please use this if you are having performance/bug issues with DH!"
+description = "TEMPORARY TOGGLE, please uncheck this if you are having performance/bug issues with DH!"
 side = "both"
 [[flavor_groups.distanthorizons.choices]]
 id = "distanthorizons_off"
