@@ -1,3 +1,4 @@
+
 [flavor_groups.dev]
 name = "Dev Mode"
 description = "DEVELOPING PURPOSES ONLY, DO NOT ENABLE"
@@ -6,6 +7,7 @@ side = "both"
 id = "dev_off"
 [[flavor_groups.dev.choices]]
 id = "dev_on"
+
 [metafile.spark]
 flavors = ["dev_on"]
 [metafile.nbt-autocomplete]
@@ -13,16 +15,17 @@ flavors = ["dev_on"]
 
 [flavor_groups.distanthorizons]
 name = "Distant Horizons"
-description = "TEMPORARY TOGGLE, please use this if you are having performance/bug issues with DH!
+description = "TEMPORARY TOGGLE, please use this if you are having performance/bug issues with DH!"
 side = "both"
 [[flavor_groups.distanthorizons.choices]]
 id = "distanthorizons_off"
 [[flavor_groups.distanthorizons.choices]]
 id = "distanthorizons_on"
+
 [metafile.distanthorizons]
 flavors = ["distanthorizons_on"]
 [metafile.ssrd]
-flavors = ["distanthorizons_on]
+flavors = ["distanthorizons_on"]
 
 [flavor_groups.shaders]
 name = "Shader Support"
@@ -31,6 +34,7 @@ description = "Dont want to use shaders? Turn this off, as you will get better p
 id = "shaders_off"
 [[flavor_groups.shaders.choices]]
 id = "shaders_on"
+
 [metafile.iris]
 flavors = ["shaders_on"]
 [metafile.iris-veil-compat]
