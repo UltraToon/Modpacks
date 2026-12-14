@@ -1,0 +1,13 @@
+name = "NBT Autocomplete"
+filename = "NBTac-NEOFORGE-1.21.1-2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UR0ocuEt/versions/2Qvhsbeo/NBTac-NEOFORGE-1.21.1-2.1.jar"
+hash-format = "sha512"
+hash = "b66f78a521a0923534315f4859531877aff3c0c870e207312caed47890f7ca33521ec89ba8668f941062509f7c9bf04cbaf5e25fab71d34f5a125dab85dd1beb"
+
+[update]
+[update.modrinth]
+mod-id = "UR0ocuEt"
+version = "2Qvhsbeo"

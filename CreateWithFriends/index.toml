@@ -34,7 +34,7 @@ hash = "65076783919b2d144e1a991b9448e7a79132fc126c950bedb6c6b1a873056540"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "67baa583e9ecfc16c25f3309b33fe8a4ccfcecf923a7f02915cb1bc92aca4f62"
+hash = "5b79a03fb3bda72496f0f6bc8c9cf44dfb527e1dc43a6efa368c5d2ddce4c0ec"
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
@@ -302,6 +302,11 @@ hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "87e4274aa2f5e80d2df21c418ac07423218fed9b4174dfc577faebebe282db56"
+metafile = true
+
+[[files]]
 file = "mods/noretina.pw.toml"
 hash = "9f03a6af19464c13f6b9be383ce2652a99d0067aee2039b3805e87a46af5c195"
 metafile = true
@@ -324,11 +329,6 @@ metafile = true
 [[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
-metafile = true
-
-[[files]]
-file = "mods/resourcify.pw.toml"
-hash = "4d8c05a4355a28c30aa2804bd4839b8795b51d0634572c33d20743786503502b"
 metafile = true
 
 [[files]]
@@ -369,6 +369,11 @@ metafile = true
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
@@ -433,8 +438,12 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "8c6f5368ab99400305e60e66bb2187fb230de9a16b3ed5e732b91786f04e61fe"
+hash = "23c2167dc61464bc29fb9bfeaa2e47e42d6b5220bee0f1afd6f60fb57e40666a"
 
 [[files]]
 file = "unsup.jar"
 hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
+
+[[files]]
+file = "unsup.toml"
+hash = "fa00163e479bded4ba98a981201d8bc0294971f23dffbb3ba3b9d006558eea27"
