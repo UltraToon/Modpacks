@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "428c4c7bc18ce6ee8a4281b42e33fe4fe0348b669eb42ed627f840d8427b4576"
+hash = "2aaf11551a4c922e7670b6d00f0cdf939e5104fb3a3994eff65486f10107720c"
 
 [[files]]
 file = "config/c2me.toml"
@@ -433,7 +433,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "0e443b98f37ddce8fb71bc5e01b975b78c6fb9ac16be4fe5699a5be3ea78d5f1"
+hash = "8c6f5368ab99400305e60e66bb2187fb230de9a16b3ed5e732b91786f04e61fe"
 
 [[files]]
 file = "unsup.jar"
