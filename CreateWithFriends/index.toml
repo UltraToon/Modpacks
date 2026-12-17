@@ -223,6 +223,11 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/gla.pw.toml"
 hash = "2cb7be6535523c37e32f1f0961b88d297bf5f53b0b496765f6d4a21bf99928ad"
 metafile = true
