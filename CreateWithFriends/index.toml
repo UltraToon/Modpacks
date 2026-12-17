@@ -2,11 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "2aaf11551a4c922e7670b6d00f0cdf939e5104fb3a3994eff65486f10107720c"
-
-[[files]]
-file = "config/c2me.toml"
-hash = "9c1e68370fa364156e00237907562feede02f10d538b88ca7a267a74d58fc2b4"
+hash = "733f0d8f0afb705c3d955e8c3675ec3dff77458e871890ebd948cfc19fb211ad"
 
 [[files]]
 file = "config/modpack_defaults/config/dynamic_fps.json"
@@ -222,11 +218,6 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
-file = "mods/freeterraforged.pw.toml"
-hash = "7ec39ac8a70ec3643143a9bc47f73d095dc221752a01dba960ca924cd4c5cdce"
-metafile = true
-
-[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
@@ -322,6 +313,11 @@ hash = "3d0c220b26e01f8b0663a87ab211b02718899aaa5dad912557f2ef0d5a163b67"
 metafile = true
 
 [[files]]
+file = "mods/northstar-redux.pw.toml"
+hash = "99a253829321625f67fdd2cacee857c4c4569c9a6a14e7adb0eed6ca7ea02dd3"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
@@ -354,6 +350,11 @@ metafile = true
 [[files]]
 file = "mods/servercore.pw.toml"
 hash = "860d3b3e2c407980ece69e51896fb5e2e1ffcdb63b6956d440f331cf73777c83"
+metafile = true
+
+[[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "b3b444ca79a5786d5c7589a7119fcf4c3e4cf73c70860c17acb63c88fc06749a"
 metafile = true
 
 [[files]]
@@ -402,13 +403,13 @@ hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
 metafile = true
 
 [[files]]
-file = "mods/terralith.pw.toml"
-hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
+file = "mods/tectonic.pw.toml"
+hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
 
 [[files]]
-file = "mods/waystones-sable.pw.toml"
-hash = "bbd6bfe1d01c35b7d689aba2eb759e5e232791f8cdcf986af6e94f881bf3813a"
+file = "mods/terralith.pw.toml"
+hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
 metafile = true
 
 [[files]]
@@ -417,18 +418,8 @@ hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-minimap-world-map-waystones-compatibility-forge.pw.toml"
-hash = "637bc567eb5260d55ce89e6471c31e4369d454607f3d6f40139f7f7bdef90af9"
-metafile = true
-
-[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
 
 [[files]]
@@ -448,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "524e91341cb287ef8195f6ef7df80030f834491e4c4ba365abca0f950873b790"
+hash = "a2be15f69a5ec4ad432d29588a3bcad077d3b0788c957e4dff31808afe8b1a7e"
 
 [[files]]
 file = "unsup.jar"
@@ -456,4 +447,4 @@ hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
 
 [[files]]
 file = "unsup.toml"
-hash = "5a12d109f578ab1efeb72ef599e663b1b9b0d56d32f355598ebd2270bca2590e"
+hash = "44f9c62f7287b156a624e31c3462ddb117aaf164f06860d857ed8c039fe66e32"
