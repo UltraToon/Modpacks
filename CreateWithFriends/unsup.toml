@@ -7,7 +7,6 @@ side = "both"
 id = "dev_off"
 [[flavor_groups.dev.choices]]
 id = "dev_on"
-
 [metafile.spark]
 flavors = ["dev_on"]
 [metafile.nbt-autocomplete]

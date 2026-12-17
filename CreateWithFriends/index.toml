@@ -243,7 +243,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-veil-compat.pw.toml"
-hash = "b476c11bda5022790fab2474dbdae4a21b23c84d652615ab1e7678503f6d3888"
+hash = "a485506e10aa312fe8786763a5a26a406ff3240541ecbdb7d4777d2efa1ceb40"
 metafile = true
 
 [[files]]
@@ -264,6 +264,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
@@ -292,6 +297,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
@@ -308,7 +318,7 @@ metafile = true
 
 [[files]]
 file = "mods/noretina.pw.toml"
-hash = "9f03a6af19464c13f6b9be383ce2652a99d0067aee2039b3805e87a46af5c195"
+hash = "3d0c220b26e01f8b0663a87ab211b02718899aaa5dad912557f2ef0d5a163b67"
 metafile = true
 
 [[files]]
@@ -438,7 +448,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "23c2167dc61464bc29fb9bfeaa2e47e42d6b5220bee0f1afd6f60fb57e40666a"
+hash = "524e91341cb287ef8195f6ef7df80030f834491e4c4ba365abca0f950873b790"
 
 [[files]]
 file = "unsup.jar"
@@ -446,4 +456,4 @@ hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
 
 [[files]]
 file = "unsup.toml"
-hash = "87a366b70b41910506c7f6491fb3b3c18c7b62357df8038018d0977e6ef31e89"
+hash = "5a12d109f578ab1efeb72ef599e663b1b9b0d56d32f355598ebd2270bca2590e"
