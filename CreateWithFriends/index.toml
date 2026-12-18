@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "733f0d8f0afb705c3d955e8c3675ec3dff77458e871890ebd948cfc19fb211ad"
+hash = "1db21e8ae814f75c10d35dedf6398be7135ef1c75c282d53f86c052a66847ce5"
 
 [[files]]
 file = "config/modpack_defaults/config/dynamic_fps.json"
@@ -444,7 +444,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "a2be15f69a5ec4ad432d29588a3bcad077d3b0788c957e4dff31808afe8b1a7e"
+hash = "121f06430b6e65d045996c2e3470e474d7f53b1f3d6287208c911c7f6f65b92f"
 
 [[files]]
 file = "unsup.jar"
