@@ -323,6 +323,11 @@ hash = "99a253829321625f67fdd2cacee857c4c4569c9a6a14e7adb0eed6ca7ea02dd3"
 metafile = true
 
 [[files]]
+file = "mods/nullscape.pw.toml"
+hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
@@ -340,6 +345,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
+file = "mods/resourcify.pw.toml"
+hash = "4d8c05a4355a28c30aa2804bd4839b8795b51d0634572c33d20743786503502b"
 metafile = true
 
 [[files]]
@@ -444,7 +454,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "121f06430b6e65d045996c2e3470e474d7f53b1f3d6287208c911c7f6f65b92f"
+hash = "2621cccab3c8a8635555e731c2a6182e8af01d3e3464bbd6eb143a907b62a831"
 
 [[files]]
 file = "unsup.jar"
@@ -452,4 +462,4 @@ hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
 
 [[files]]
 file = "unsup.toml"
-hash = "44f9c62f7287b156a624e31c3462ddb117aaf164f06860d857ed8c039fe66e32"
+hash = "f828d11e14f665729ea4b7c3e081cf6f766fdbf1b5878c8f1d0d6522321377c7"

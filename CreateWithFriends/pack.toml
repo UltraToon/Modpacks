@@ -1,4 +1,4 @@
-name = "CreateTeam"
+name = "CreateCraft"
 author = "UltraToon"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "941bf7e6587576e25b1e80ff8e92858eb5225123167079a5786e5859238e1301"
+hash = "294298cac1ed4e4a5346ec24eb3cac7e88954db3b2814155f370042e3820205c"
 
 [versions]
 minecraft = "1.21.1"
