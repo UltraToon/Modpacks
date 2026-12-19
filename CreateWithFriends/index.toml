@@ -459,7 +459,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "2621cccab3c8a8635555e731c2a6182e8af01d3e3464bbd6eb143a907b62a831"
+hash = "6b1f6b3fe4461a02bacc26575eb92b304cba468f402b1867b8a822b8ebb2cd85"
 
 [[files]]
 file = "unsup.jar"
@@ -467,4 +467,4 @@ hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
 
 [[files]]
 file = "unsup.toml"
-hash = "65e59b835c764541c7fb0b262311685616cf54452402d3090e0780f3160833b1"
+hash = "16287ebd069bbd5816b3735115e6d08a34befd388139e6d51602caa430d5a768"

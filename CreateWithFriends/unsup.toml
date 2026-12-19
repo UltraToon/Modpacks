@@ -1,55 +1,20 @@
-[flavor_groups.shaders]
-name = "Shader Support"
-description = "Dont want to use shaders? Turn this off, as you will get better performance also."
-side = "client"
-[[flavor_groups.shaders.choices]]
-id = "shaders_off"
-[[flavor_groups.shaders.choices]]
-id = "shaders_on"
-[metafile.iris]
-flavors = ["shaders_on"]
-[metafile.iris-veil-compat]
-flavors = ["shaders_on"]
-[metafile.colorwheel]
-flavors = ["shaders_on"]
+[flavor_groups]
+shaders = { name = "Shader Support", description = "Dont want to use shaders? Turn this off, as you will get better performance also.", side = "client", choices = ["shaders_off", "shaders_on"] }
+lite = { name = "Lite Mode", description = "Disables extra visual/sound mods for better FPS and lower RAM usage. Doesn't change gameplay.", side = "client", choices = ["lite_off", "lite_on"] }
+distanthorizons = { name = "Distant Horizons", description = "WIP - Disable if you are having issues or crashes.", side = "both", choices = ["distanthorizons_off", "distanthorizons_on"] }
+dev = { name = "Dev Mode", description = "DEVELOPING PURPOSES ONLY, DO NOT ENABLE", side = "both", choices = ["dev_off", "dev_on"] }
 
-[flavor_groups.lite]
-name = "Lite Mode"
-description = "Disables extra visual/sound mods for better FPS and lower RAM usage. Doesn't change gameplay."
-side = "client"
-[[flavor_groups.lite.choices]]
-id = "lite_off"
-[[flavor_groups.lite.choices]]
-id = "lite_on"
-[metafile.ambientsounds]
-flavors = ["lite_off"]
-[metafile.sound-physics-remastered]
-flavors = ["lite_off"]
-[metafile.stellarview]
-flavors = ["lite_off"]
+[metafile]
+iris = { flavors = ["shaders_on"] }
+iris-veil-compat = { flavors = ["shaders_on"] }
+colorwheel = { flavors = ["shaders_on"] }
 
-[flavor_groups.distanthorizons]
-name = "Distant Horizons"
-description = "WIP - Disable if you are having issues or crashes."
-side = "both"
-[[flavor_groups.distanthorizons.choices]]
-id = "distanthorizons_off"
-[[flavor_groups.distanthorizons.choices]]
-id = "distanthorizons_on"
-[metafile.distanthorizons]
-flavors = ["distanthorizons_on"]
-[metafile.ssrd]
-flavors = ["distanthorizons_on"]
+ambientsounds = { flavors = ["lite_off"] }
+sound-physics-remastered = { flavors = ["lite_off"] }
+stellarview = { flavors = ["lite_off"] }
 
-[flavor_groups.dev]
-name = "Dev Mode"
-description = "DEVELOPING PURPOSES ONLY, DO NOT ENABLE"
-side = "both"
-[[flavor_groups.dev.choices]]
-id = "dev_off"
-[[flavor_groups.dev.choices]]
-id = "dev_on"
-[metafile.spark]
-flavors = ["dev_on"]
-[metafile.nbt-autocomplete]
-flavors = ["dev_on"]
+distanthorizons = { flavors = ["distanthorizons_on"] }
+ssrd = { flavors = ["distanthorizons_on"] }
+
+spark = { flavors = ["dev_on"] }
+nbt-autocomplete = { flavors = ["dev_on"] }
