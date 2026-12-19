@@ -1,8 +1,8 @@
 [flavor_groups]
-lite = { name = "Lite Mode", description = "<b>On:</b> disables extra visual and sound mods (best FPS and lowest RAM use). Recommended for 8 GB Macs.<br/><b>Off:</b> keeps Ambient Sounds, Sound Physics, and Stellar View.<br/>Does not change gameplay.", side = "client", choices = ["lite_off", "lite_on"] }
-shaders = { name = "Shader Support", description = "<b>On:</b> enables Iris and shader support. Shader packs are still added separately.<br/><b>Off:</b> better performance and fewer graphics issues, especially on Macs.", side = "client", choices = ["shaders_off", "shaders_on"] }
-distanthorizons = { name = "Distant Horizons", description = "Adds far-away terrain LOD via Distant Horizons and SSRD.<br/><b>On:</b> longer view distance, but heavier on RAM/GPU and still experimental.<br/><b>Off:</b> recommended for LAGGING Macs, or if you see crashes or stutter.", side = "both", choices = ["distanthorizons_off", "distanthorizons_on"] }
-dev = { name = "Troubleshooting Tools", description = "Adds Spark and NBT Autocomplete for debugging.<br/><b>Leave Off</b> unless a pack developer asks you to turn it on.", side = "both", choices["dev_off", "dev_on"] }
+shaders = { name = "Shader Support", description = "Dont want to use shaders? Turn this off, as you will get better performance also.", side = "client", choices = ["shaders_off", "shaders_on"] }
+lite = { name = "Lite Mode", description = "Disables extra visual/sound mods for better FPS and lower RAM usage. Doesn't change gameplay.", side = "client", choices = ["lite_off", "lite_on"] }
+distanthorizons = { name = "Distant Horizons", description = "WIP - Disable if you are having issues or crashes.", side = "both", choices = ["distanthorizons_off", "distanthorizons_on"] }
+dev = { name = "Dev Mode", description = "DEVELOPING PURPOSES ONLY, DO NOT ENABLE", side = "both", choices = ["dev_off", "dev_on"] }
 
 [metafile]
 iris = { flavors = ["shaders_on"] }
