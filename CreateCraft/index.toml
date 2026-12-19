@@ -408,6 +408,11 @@ hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]
+file = "mods/stellarview.pw.toml"
+hash = "bfbae645c9ab19d3e3b5ef5bc0929774462da167f76d2cbcda117b80f9dc55e3"
+metafile = true
+
+[[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
@@ -454,7 +459,7 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "2621cccab3c8a8635555e731c2a6182e8af01d3e3464bbd6eb143a907b62a831"
+hash = "eee28f98955a9e440972443805a012f4b576ed204351fcf4fd96833f528b3fb4"
 
 [[files]]
 file = "unsup.jar"
@@ -462,4 +467,4 @@ hash = "e4e5cd8be351472d67107e840a0aa1d0a356e042221bf70d644cb1052196eb7b"
 
 [[files]]
 file = "unsup.toml"
-hash = "f828d11e14f665729ea4b7c3e081cf6f766fdbf1b5878c8f1d0d6522321377c7"
+hash = "65e59b835c764541c7fb0b262311685616cf54452402d3090e0780f3160833b1"

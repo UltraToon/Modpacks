@@ -24,7 +24,9 @@ id = "lite_on"
 [metafile.ambientsounds]
 flavors = ["lite_off"]
 [metafile.sound-physics-remastered]
-flavors = ["lite_off]
+flavors = ["lite_off"]
+[metafile.stellarview]
+flavors = ["lite_off"]
 
 [flavor_groups.distanthorizons]
 name = "Distant Horizons"
